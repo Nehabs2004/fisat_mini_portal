@@ -1,0 +1,337 @@
+{
+  "2019": {
+    "S1": [
+      { "title": "Linear Algebra and Calculus", "reference": "Thomas and Finney, Erwin Kreyszig", "branch": "All" },
+      { "title": "Engineering Physics", "reference": "Dr. A.J. Baiju, Young & Freedman", "branch": "All" },
+      { "title": "Engineering Mechanics", "reference": "Timoshenko and Young, S.S. Bhavikatti", "branch": "All" },
+      { "title": "Basics of Civil and Mechanics", "reference": "Dr. P. N. Chandramouli, R.K. Rajput", "branch": "All" },
+      { "title": "Life Skill", "reference": "Prof. V. Rajasekharan Pillai", "branch": "All" }
+    ],
+    "S2": [
+      { "title": "Differential Equations", "reference": "Shepley L. Ross, Erwin Kreyszig", "branch": "All" },
+      { "title": "Basics of Electrical and Electronics", "reference": "Mehta & Mehta, D.P. Kothari", "branch": "All" },
+      { "title": "Engineering Graphics", "reference": "N.D. Bhatt, P.S. Gill", "branch": "All" },
+      { "title": "Engineering Chemistry", "reference": "Jain & Jain, O.G. Palanna", "branch": "All" },
+      { "title": "C Programming", "reference": "E. Balagurusamy, Brian W. Kernighan", "branch": "All" },
+      { "title": "Professional Communication", "reference": "Meenakshi Raman & Sangeeta Sharma", "branch": "All" }
+    ],
+    "S3": [
+      { "title": "Data Structures in C Program", "reference": "Seymour Lipschutz, Horowitz & Sahni", "branch": "Computer Science" },
+      { "title": "OOP in Java", "reference": "Herbert Schildt, E. Balagurusamy", "branch": "Computer Science" },
+      { "title": "Logic System Design", "reference": "Morris Mano, Charles Roth", "branch": "Computer Science" },
+      { "title": "Discrete Mathematical Structures", "reference": "Tremblay & Manohar, Kenneth H. Rosen", "branch": "Computer Science" },
+      { "title": "Sustainable Engineering", "reference": "Allen & Shonnard", "branch": "Computer Science" },
+
+      { "title": "Partial Differential Equation and Complex Analysis", "reference": "S. Chand, Kreyszig", "branch": "Electronics and Communication" },
+      { "title": "Solid State Devices", "reference": "Ben G. Streetman, Sze", "branch": "Electronics and Communication" },
+      { "title": "Network Theory", "reference": "Van Valkenburg, Hayt & Kemmerly", "branch": "Electronics and Communication" },
+      { "title": "Logic Circuit Design", "reference": "Morris Mano, Charles Roth", "branch": "Electronics and Communication" },
+
+      { "title": "Electrical Circuit and Network", "reference": "M. E. Van Valkenburg", "branch": "Electrical Engineering" },
+      { "title": "Analog Electronics", "reference": "Sedra & Smith", "branch": "Electrical Engineering" },
+      { "title": "Measurement and Instrumentation", "reference": "A.K. Sawhney", "branch": "Electrical Engineering" },
+      { "title": "Electromagnetic Fields", "reference": "Sadiku", "branch": "Electrical Engineering" },
+      { "title": "Microprocessors and Microcontrollers", "reference": "Ramesh Gaonkar", "branch": "Electrical Engineering" },
+
+      { "title": "Mechanics of Solid", "reference": "Beer & Johnston", "branch": "Civil Engineering" },
+      { "title": "Mechanics of Fluid", "reference": "White, Streeter", "branch": "Civil Engineering" },
+      { "title": "Metallurgy & Material Science", "reference": "V. Raghavan", "branch": "Civil Engineering" },
+      { "title": "Surveying & Geomatics", "reference": "B. C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Fluid Mechanics & Hydraulics", "reference": "R.K. Bansal", "branch": "Civil Engineering" }
+    ],
+    "S4": [
+      { "title": "Graph Theory", "reference": "Narsingh Deo, Bondy & Murty", "branch": "Computer Science" },
+      { "title": "Computer Organization and Architecture", "reference": "Morris Mano, Stallings", "branch": "Computer Science" },
+      { "title": "Database Management System", "reference": "Korth, Navathe", "branch": "Computer Science" },
+      { "title": "Operating System", "reference": "Silberschatz, Galvin", "branch": "Computer Science" },
+      { "title": "Design and Engineering", "reference": "Prof. Rajesh Menon", "branch": "Computer Science" },
+      { "title": "Constitution of India", "reference": "Bare Act", "branch": "Computer Science" },
+
+      { "title": "Probability, Statics and Numerical Methods", "reference": "Miller & Freund, S.C. Gupta", "branch": "Electronics and Communication" },
+      { "title": "Analog Circuits", "reference": "Boylestad, Sedra & Smith", "branch": "Electronics and Communication" },
+      { "title": "Signals and Systems", "reference": "Oppenheim & Willsky", "branch": "Electronics and Communication" },
+      { "title": "Computer Architecture and Microcontrollers", "reference": "M. Morris Mano, Raj Kamal", "branch": "Electronics and Communication" },
+
+      { "title": "Engineering Geology", "reference": "F.G. Bell", "branch": "Civil Engineering" },
+      { "title": "Geotechnical Engineering 1", "reference": "B.C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Transportation Engineering", "reference": "L.R. Kadiyali", "branch": "Civil Engineering" },
+      { "title": "Probability, Random Processes and Numerical Methods", "reference": "S.C. Gupta", "branch": "Electrical Engineering" },
+      { "title": "DC Machines and Transformers", "reference": "I.J. Nagrath", "branch": "Electrical Engineering" },
+      { "title": "Electromagnetic Theory", "reference": "Sadiku", "branch": "Electrical Engineering" },
+      { "title": "Digital Electronics", "reference": "Morris Mano", "branch": "Electrical Engineering" }
+    ],
+    "S5": [
+      { "title": "Formal Language and Automata Theory", "reference": "Hopcroft & Ullman", "branch": "Computer Science" },
+      { "title": "Computer Networks", "reference": "Tanenbaum, Kurose", "branch": "Computer Science" },
+      { "title": "Web Programming", "reference": "Jon Duckett", "branch": "Computer Science" },
+      { "title": "Virtual Reality", "reference": "Grigore Burdea", "branch": "Computer Science" },
+      { "title": "Object Oriented Design and Modelling", "reference": "Grady Booch", "branch": "Computer Science" },
+      { "title": "Disaster Management", "reference": "Satish Modh", "branch": "Computer Science" },
+
+      { "title": "Linear Integrated Circuits", "reference": "Ramakant Gayakwad", "branch": "Electronics and Communication" },
+      { "title": "Digital Signal Processing", "reference": "Oppenheim, Proakis", "branch": "Electronics and Communication" },
+      { "title": "Analog and Digital Communication", "reference": "Simon Haykin, Taub & Schilling", "branch": "Electronics and Communication" },
+      { "title": "Control Systems", "reference": "Nagrath & Gopal, Ogata", "branch": "Electronics and Communication" },
+
+      { "title": "Structural Analysis 1", "reference": "R.C. Hibbeler", "branch": "Civil Engineering" },
+      { "title": "Design of Concrete Structures", "reference": "Nilson & Darwin", "branch": "Civil Engineering" },
+      { "title": "Geotechnical Engineering 2", "reference": "B.C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Hydrology and Water Resources Engineering", "reference": "K. Subramanya", "branch": "Civil Engineering" },
+      { "title": "Construction Technology and Management", "reference": "B.C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Power Systems", "reference": "I.J. Nagrath", "branch": "Electrical Engineering" },
+      { "title": "Signals and Systems", "reference": "Oppenheim & Willsky", "branch": "Electrical Engineering" },
+      { "title": "Synchronous and Induction Machines", "reference": "P.K. Gupta", "branch": "Electrical Engineering" },
+      { "title": "Mechanics of Machinery", "reference": "Beer & Johnston", "branch": "Mechanical Engineering" },
+      { "title": "Thermal Engineering", "reference": "R.K. Rajput", "branch": "Mechanical Engineering" },
+      { "title": "Machine Tools and Metrology", "reference": "G. R. Nagpal", "branch": "Mechanical Engineering" }
+    ],
+    "S6": [
+
+  { "title": "Compiler Design", "reference": "Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman", "branch": "Computer Science" },
+  { "title": "Algorithm Analysis and Design", "reference": "Cormen, Leiserson, Rivest, Stein", "branch": "Computer Science" },
+  { "title": "Computer Graphics and Image Processing", "reference": "Donald Hearn, M. Pauline Baker", "branch": "Computer Science" },
+  { "title": "Industrial Economics and Foreign Trade", "reference": "Koutsoyiannis", "branch": "Computer Science" },
+  { "title": "Management for Traders", "reference": "Harold Koontz", "branch": "Computer Science" },
+
+  
+  { "title": "Electromagnetics", "reference": "David K. Cheng", "branch": "Electronics and Communication" },
+  { "title": "VLSI Circuit Design", "reference": "Weste & Harris", "branch": "Electronics and Communication" },
+  { "title": "Information Theory and Coding", "reference": "Ranjan Bose", "branch": "Electronics and Communication" },
+
+ 
+  { "title": "Design of Hydraulic Structures", "reference": "Varshney", "branch": "Electrical Engineering" },
+  { "title": "Design of Concrete Structures", "reference": "Varghese", "branch": "Electrical Engineering" },
+  { "title": "Computer Programming & Computational Techniques", "reference": "Balagurusamy", "branch": "Electrical Engineering" },
+  { "title": "Transportation Engineering 1", "reference": "L.R. Kadiyali", "branch": "Electrical Engineering" },
+  { "title": "Principles of Management", "reference": "Koontz & Weihrich", "branch": "Electrical Engineering" },
+  { "title": "Linear Control Systems", "reference": "Ogata", "branch": "Electrical Engineering" },
+  { "title": "Power Electronics", "reference": "P.C. Sen", "branch": "Electrical Engineering" },
+  { "title": "Power Systems 2", "reference": "C.L. Wadhwa", "branch": "Electrical Engineering" },
+  { "title": "Heat & Mass Transfer", "reference": "R.K. Rajput", "branch": "Electrical Engineering" },
+  { "title": "Dynamics of Machinery", "reference": "Rattan", "branch": "Electrical Engineering" },
+  { "title": "Advanced Manufacturing Technology", "reference": "Groover", "branch": "Electrical Engineering" },
+  { "title": "Computer Aided Design and Analysis", "reference": "Shah & Rana", "branch": "Electrical Engineering" },
+  { "title": "Metrology and Instrumentation", "reference": "R.K. Jain", "branch": "Electrical Engineering" },
+
+  
+  { "title": "Design of Hydraulic Structures", "reference": "Varshney", "branch": "Mechanical Engineering" },
+  { "title": "Design of Concrete Structures", "reference": "Varghese", "branch": "Mechanical Engineering" },
+  { "title": "Computer Programming & Computational Techniques", "reference": "Balagurusamy", "branch": "Mechanical Engineering" },
+  { "title": "Transportation Engineering 1", "reference": "L.R. Kadiyali", "branch": "Mechanical Engineering" },
+  { "title": "Principles of Management", "reference": "Koontz & Weihrich", "branch": "Mechanical Engineering" },
+  { "title": "Linear Control Systems", "reference": "Ogata", "branch": "Mechanical Engineering" },
+  { "title": "Power Electronics", "reference": "P.C. Sen", "branch": "Mechanical Engineering" },
+  { "title": "Power Systems 2", "reference": "C.L. Wadhwa", "branch": "Mechanical Engineering" },
+  { "title": "Heat & Mass Transfer", "reference": "R.K. Rajput", "branch": "Mechanical Engineering" },
+  { "title": "Dynamics of Machinery", "reference": "Rattan", "branch": "Mechanical Engineering" },
+  { "title": "Advanced Manufacturing Technology", "reference": "Groover", "branch": "Mechanical Engineering" },
+  { "title": "Computer Aided Design and Analysis", "reference": "Shah & Rana", "branch": "Mechanical Engineering" },
+  { "title": "Metrology and Instrumentation", "reference": "R.K. Jain", "branch": "Mechanical Engineering" }
+],
+"S7": [
+  
+  { "title": "Artificial Intelligence", "reference": "Stuart Russell, Peter Norvig", "branch": "Computer Science" },
+  { "title": "Industrial Safety Engineering", "reference": "R. K. Jain", "branch": "Computer Science" },
+
+  
+  { "title": "Microwaves and Antennae", "reference": "David M. Pozar, Balanis", "branch": "Electronics & Communication" },
+
+  { "title": "Advanced Control Systems", "reference": "Ogata", "branch": "All Branches" },
+  { "title": "Design of Machine Elements 1", "reference": "Shigley & Mischke", "branch": "All Branches" },
+  { "title": "Advanced Energy Engineering", "reference": "F.C. Turner", "branch": "All Branches" },
+  { "title": "Refrigeration and Air Conditioning", "reference": "C.P. Arora", "branch": "All Branches" },
+  { "title": "Mechatronics", "reference": "W. Bolton", "branch": "All Branches" },
+  { "title": "Compressible Fluid Flow", "reference": "Yahya", "branch": "All Branches" },
+  { "title": "Design of Steel Structures", "reference": "Reddy", "branch": "All Branches" },
+  { "title": "Environmental Engineering 1", "reference": "Peavy, Rowe & Tchobanoglous", "branch": "All Branches" },
+  { "title": "Quantity Surveying & Valuation", "reference": "B.C. Punmia", "branch": "All Branches" },
+  { "title": "Structural Analysis 3", "reference": "R.C. Hibbeler", "branch": "All Branches" },
+  { "title": "Transportation Engineering 2", "reference": "Kadiyali", "branch": "All Branches" }
+],
+
+"S8": [
+ 
+  { "title": "Distributed Computing", "reference": "Coulouris et al.", "branch": "Computer Science" },
+
+ 
+  { "title": "Wireless Communication", "reference": "Simon Haykin, T. L. Singal", "branch": "Electronics & Communication" },
+
+  
+  { "title": "Design of Machine Elements 2", "reference": "Shigley & Mischke", "branch": "All Branches" },
+  { "title": "Industrial Engineering", "reference": "M. P. Groover", "branch": "All Branches" },
+  { "title": "Electrical System Design and Estimation", "reference": "K. B. Raina", "branch": "All Branches" },
+  { "title": "Advanced Water Resources", "reference": "Subramanya", "branch": "All Branches" },
+  { "title": "Coastal Engineering", "reference": "Dean & Dalrymple", "branch": "All Branches" }
+]
+
+  },
+ 
+  "2024": {
+
+"S1": [
+      { "title": "Linear Algebra and Calculus", "reference": "Thomas and Finney, Erwin Kreyszig", "branch": "All" },
+      { "title": "Engineering Physics", "reference": "Dr. A.J. Baiju, Young & Freedman", "branch": "All" },
+      { "title": "Engineering Mechanics", "reference": "Timoshenko and Young, S.S. Bhavikatti", "branch": "All" },
+      { "title": "Basics of Civil and Mechanics", "reference": "Dr. P. N. Chandramouli, R.K. Rajput", "branch": "All" },
+      { "title": "Life Skill", "reference": "Prof. V. Rajasekharan Pillai", "branch": "All" }
+    ],
+    "S2": [
+      { "title": "Differential Equations", "reference": "Shepley L. Ross, Erwin Kreyszig", "branch": "All" },
+      { "title": "Basics of Electrical and Electronics", "reference": "Mehta & Mehta, D.P. Kothari", "branch": "All" },
+      { "title": "Engineering Graphics", "reference": "N.D. Bhatt, P.S. Gill", "branch": "All" },
+      { "title": "Engineering Chemistry", "reference": "Jain & Jain, O.G. Palanna", "branch": "All" },
+      { "title": "C Programming", "reference": "E. Balagurusamy, Brian W. Kernighan", "branch": "All" },
+      { "title": "Professional Communication", "reference": "Meenakshi Raman & Sangeeta Sharma", "branch": "All" }
+    ],
+    "S3": [
+      { "title": "Data Structures in C Program", "reference": "Seymour Lipschutz, Horowitz & Sahni", "branch": "Computer Science" },
+      { "title": "OOP in Java", "reference": "Herbert Schildt, E. Balagurusamy", "branch": "Computer Science" },
+      { "title": "Logic System Design", "reference": "Morris Mano, Charles Roth", "branch": "Computer Science" },
+      { "title": "Discrete Mathematical Structures", "reference": "Tremblay & Manohar, Kenneth H. Rosen", "branch": "Computer Science" },
+      { "title": "Sustainable Engineering", "reference": "Allen & Shonnard", "branch": "Computer Science" },
+
+      { "title": "Partial Differential Equation and Complex Analysis", "reference": "S. Chand, Kreyszig", "branch": "Electronics and Communication" },
+      { "title": "Solid State Devices", "reference": "Ben G. Streetman, Sze", "branch": "Electronics and Communication" },
+      { "title": "Network Theory", "reference": "Van Valkenburg, Hayt & Kemmerly", "branch": "Electronics and Communication" },
+      { "title": "Logic Circuit Design", "reference": "Morris Mano, Charles Roth", "branch": "Electronics and Communication" },
+
+      { "title": "Electrical Circuit and Network", "reference": "M. E. Van Valkenburg", "branch": "Electrical Engineering" },
+      { "title": "Analog Electronics", "reference": "Sedra & Smith", "branch": "Electrical Engineering" },
+      { "title": "Measurement and Instrumentation", "reference": "A.K. Sawhney", "branch": "Electrical Engineering" },
+      { "title": "Electromagnetic Fields", "reference": "Sadiku", "branch": "Electrical Engineering" },
+      { "title": "Microprocessors and Microcontrollers", "reference": "Ramesh Gaonkar", "branch": "Electrical Engineering" },
+
+      { "title": "Mechanics of Solid", "reference": "Beer & Johnston", "branch": "Civil Engineering" },
+      { "title": "Mechanics of Fluid", "reference": "White, Streeter", "branch": "Civil Engineering" },
+      { "title": "Metallurgy & Material Science", "reference": "V. Raghavan", "branch": "Civil Engineering" },
+      { "title": "Surveying & Geomatics", "reference": "B. C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Fluid Mechanics & Hydraulics", "reference": "R.K. Bansal", "branch": "Civil Engineering" }
+    ],
+    "S4": [
+      { "title": "Graph Theory", "reference": "Narsingh Deo, Bondy & Murty", "branch": "Computer Science" },
+      { "title": "Computer Organization and Architecture", "reference": "Morris Mano, Stallings", "branch": "Computer Science" },
+      { "title": "Database Management System", "reference": "Korth, Navathe", "branch": "Computer Science" },
+      { "title": "Operating System", "reference": "Silberschatz, Galvin", "branch": "Computer Science" },
+      { "title": "Design and Engineering", "reference": "Prof. Rajesh Menon", "branch": "Computer Science" },
+      { "title": "Constitution of India", "reference": "Bare Act", "branch": "Computer Science" },
+
+      { "title": "Probability, Statics and Numerical Methods", "reference": "Miller & Freund, S.C. Gupta", "branch": "Electronics and Communication" },
+      { "title": "Analog Circuits", "reference": "Boylestad, Sedra & Smith", "branch": "Electronics and Communication" },
+      { "title": "Signals and Systems", "reference": "Oppenheim & Willsky", "branch": "Electronics and Communication" },
+      { "title": "Computer Architecture and Microcontrollers", "reference": "M. Morris Mano, Raj Kamal", "branch": "Electronics and Communication" },
+
+      { "title": "Engineering Geology", "reference": "F.G. Bell", "branch": "Civil Engineering" },
+      { "title": "Geotechnical Engineering 1", "reference": "B.C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Transportation Engineering", "reference": "L.R. Kadiyali", "branch": "Civil Engineering" },
+      { "title": "Probability, Random Processes and Numerical Methods", "reference": "S.C. Gupta", "branch": "Electrical Engineering" },
+      { "title": "DC Machines and Transformers", "reference": "I.J. Nagrath", "branch": "Electrical Engineering" },
+      { "title": "Electromagnetic Theory", "reference": "Sadiku", "branch": "Electrical Engineering" },
+      { "title": "Digital Electronics", "reference": "Morris Mano", "branch": "Electrical Engineering" }
+    ],
+    "S5": [
+      { "title": "Formal Language and Automata Theory", "reference": "Hopcroft & Ullman", "branch": "Computer Science" },
+      { "title": "Computer Networks", "reference": "Tanenbaum, Kurose", "branch": "Computer Science" },
+      { "title": "Web Programming", "reference": "Jon Duckett", "branch": "Computer Science" },
+      { "title": "Virtual Reality", "reference": "Grigore Burdea", "branch": "Computer Science" },
+      { "title": "Object Oriented Design and Modelling", "reference": "Grady Booch", "branch": "Computer Science" },
+      { "title": "Disaster Management", "reference": "Satish Modh", "branch": "Computer Science" },
+
+      { "title": "Linear Integrated Circuits", "reference": "Ramakant Gayakwad", "branch": "Electronics and Communication" },
+      { "title": "Digital Signal Processing", "reference": "Oppenheim, Proakis", "branch": "Electronics and Communication" },
+      { "title": "Analog and Digital Communication", "reference": "Simon Haykin, Taub & Schilling", "branch": "Electronics and Communication" },
+      { "title": "Control Systems", "reference": "Nagrath & Gopal, Ogata", "branch": "Electronics and Communication" },
+
+      { "title": "Structural Analysis 1", "reference": "R.C. Hibbeler", "branch": "Civil Engineering" },
+      { "title": "Design of Concrete Structures", "reference": "Nilson & Darwin", "branch": "Civil Engineering" },
+      { "title": "Geotechnical Engineering 2", "reference": "B.C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Hydrology and Water Resources Engineering", "reference": "K. Subramanya", "branch": "Civil Engineering" },
+      { "title": "Construction Technology and Management", "reference": "B.C. Punmia", "branch": "Civil Engineering" },
+      { "title": "Power Systems", "reference": "I.J. Nagrath", "branch": "Electrical Engineering" },
+      { "title": "Signals and Systems", "reference": "Oppenheim & Willsky", "branch": "Electrical Engineering" },
+      { "title": "Synchronous and Induction Machines", "reference": "P.K. Gupta", "branch": "Electrical Engineering" },
+      { "title": "Mechanics of Machinery", "reference": "Beer & Johnston", "branch": "Mechanical Engineering" },
+      { "title": "Thermal Engineering", "reference": "R.K. Rajput", "branch": "Mechanical Engineering" },
+      { "title": "Machine Tools and Metrology", "reference": "G. R. Nagpal", "branch": "Mechanical Engineering" }
+    ],
+    "S6": [
+
+  { "title": "Compiler Design", "reference": "Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman", "branch": "Computer Science" },
+  { "title": "Algorithm Analysis and Design", "reference": "Cormen, Leiserson, Rivest, Stein", "branch": "Computer Science" },
+  { "title": "Computer Graphics and Image Processing", "reference": "Donald Hearn, M. Pauline Baker", "branch": "Computer Science" },
+  { "title": "Industrial Economics and Foreign Trade", "reference": "Koutsoyiannis", "branch": "Computer Science" },
+  { "title": "Management for Traders", "reference": "Harold Koontz", "branch": "Computer Science" },
+
+  
+  { "title": "Electromagnetics", "reference": "David K. Cheng", "branch": "Electronics and Communication" },
+  { "title": "VLSI Circuit Design", "reference": "Weste & Harris", "branch": "Electronics and Communication" },
+  { "title": "Information Theory and Coding", "reference": "Ranjan Bose", "branch": "Electronics and Communication" },
+
+ 
+  { "title": "Design of Hydraulic Structures", "reference": "Varshney", "branch": "Electrical Engineering" },
+  { "title": "Design of Concrete Structures", "reference": "Varghese", "branch": "Electrical Engineering" },
+  { "title": "Computer Programming & Computational Techniques", "reference": "Balagurusamy", "branch": "Electrical Engineering" },
+  { "title": "Transportation Engineering 1", "reference": "L.R. Kadiyali", "branch": "Electrical Engineering" },
+  { "title": "Principles of Management", "reference": "Koontz & Weihrich", "branch": "Electrical Engineering" },
+  { "title": "Linear Control Systems", "reference": "Ogata", "branch": "Electrical Engineering" },
+  { "title": "Power Electronics", "reference": "P.C. Sen", "branch": "Electrical Engineering" },
+  { "title": "Power Systems 2", "reference": "C.L. Wadhwa", "branch": "Electrical Engineering" },
+  { "title": "Heat & Mass Transfer", "reference": "R.K. Rajput", "branch": "Electrical Engineering" },
+  { "title": "Dynamics of Machinery", "reference": "Rattan", "branch": "Electrical Engineering" },
+  { "title": "Advanced Manufacturing Technology", "reference": "Groover", "branch": "Electrical Engineering" },
+  { "title": "Computer Aided Design and Analysis", "reference": "Shah & Rana", "branch": "Electrical Engineering" },
+  { "title": "Metrology and Instrumentation", "reference": "R.K. Jain", "branch": "Electrical Engineering" },
+
+  
+  { "title": "Design of Hydraulic Structures", "reference": "Varshney", "branch": "Mechanical Engineering" },
+  { "title": "Design of Concrete Structures", "reference": "Varghese", "branch": "Mechanical Engineering" },
+  { "title": "Computer Programming & Computational Techniques", "reference": "Balagurusamy", "branch": "Mechanical Engineering" },
+  { "title": "Transportation Engineering 1", "reference": "L.R. Kadiyali", "branch": "Mechanical Engineering" },
+  { "title": "Principles of Management", "reference": "Koontz & Weihrich", "branch": "Mechanical Engineering" },
+  { "title": "Linear Control Systems", "reference": "Ogata", "branch": "Mechanical Engineering" },
+  { "title": "Power Electronics", "reference": "P.C. Sen", "branch": "Mechanical Engineering" },
+  { "title": "Power Systems 2", "reference": "C.L. Wadhwa", "branch": "Mechanical Engineering" },
+  { "title": "Heat & Mass Transfer", "reference": "R.K. Rajput", "branch": "Mechanical Engineering" },
+  { "title": "Dynamics of Machinery", "reference": "Rattan", "branch": "Mechanical Engineering" },
+  { "title": "Advanced Manufacturing Technology", "reference": "Groover", "branch": "Mechanical Engineering" },
+  { "title": "Computer Aided Design and Analysis", "reference": "Shah & Rana", "branch": "Mechanical Engineering" },
+  { "title": "Metrology and Instrumentation", "reference": "R.K. Jain", "branch": "Mechanical Engineering" }
+],
+"S7": [
+  
+  { "title": "Artificial Intelligence", "reference": "Stuart Russell, Peter Norvig", "branch": "Computer Science" },
+  { "title": "Industrial Safety Engineering", "reference": "R. K. Jain", "branch": "Computer Science" },
+
+  
+  { "title": "Microwaves and Antennae", "reference": "David M. Pozar, Balanis", "branch": "Electronics & Communication" },
+
+  { "title": "Advanced Control Systems", "reference": "Ogata", "branch": "All Branches" },
+  { "title": "Design of Machine Elements 1", "reference": "Shigley & Mischke", "branch": "All Branches" },
+  { "title": "Advanced Energy Engineering", "reference": "F.C. Turner", "branch": "All Branches" },
+  { "title": "Refrigeration and Air Conditioning", "reference": "C.P. Arora", "branch": "All Branches" },
+  { "title": "Mechatronics", "reference": "W. Bolton", "branch": "All Branches" },
+  { "title": "Compressible Fluid Flow", "reference": "Yahya", "branch": "All Branches" },
+  { "title": "Design of Steel Structures", "reference": "Reddy", "branch": "All Branches" },
+  { "title": "Environmental Engineering 1", "reference": "Peavy, Rowe & Tchobanoglous", "branch": "All Branches" },
+  { "title": "Quantity Surveying & Valuation", "reference": "B.C. Punmia", "branch": "All Branches" },
+  { "title": "Structural Analysis 3", "reference": "R.C. Hibbeler", "branch": "All Branches" },
+  { "title": "Transportation Engineering 2", "reference": "Kadiyali", "branch": "All Branches" }
+],
+
+"S8": [
+ 
+  { "title": "Distributed Computing", "reference": "Coulouris et al.", "branch": "Computer Science" },
+
+ 
+  { "title": "Wireless Communication", "reference": "Simon Haykin, T. L. Singal", "branch": "Electronics & Communication" },
+
+  
+  { "title": "Design of Machine Elements 2", "reference": "Shigley & Mischke", "branch": "All Branches" },
+  { "title": "Industrial Engineering", "reference": "M. P. Groover", "branch": "All Branches" },
+  { "title": "Electrical System Design and Estimation", "reference": "K. B. Raina", "branch": "All Branches" },
+  { "title": "Advanced Water Resources", "reference": "Subramanya", "branch": "All Branches" },
+  { "title": "Coastal Engineering", "reference": "Dean & Dalrymple", "branch": "All Branches" }
+]
+
+
+  }
+ } 

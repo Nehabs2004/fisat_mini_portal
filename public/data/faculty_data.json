@@ -1,0 +1,639 @@
+{
+  "Computer Science": [
+    {
+      "name": "Merin Cheriyan",
+      "position": "Professor",
+      "email": "merincherian@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Meera Treesa",
+      "position": "Professor",
+      "email": "meeratreesa@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Sheelu Susan",
+      "position": "Professor",
+      "email": "sheelususan@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Ancy Antony",
+      "position": "Professor",
+      "email": "ancyantony@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Arun Kumar M N",
+      "position": "Professor",
+      "email": "akmar_mn11@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Dr. Deepa Mary Mathews",
+      "position": "Professor",
+      "email": "deepamarymathews@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Hema Krishnan",
+      "position": "Professor",
+      "email": "hemakrishnan@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Ierin Babu",
+      "position": "Professor",
+      "email": "ierinbabu@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Neenu Johnson",
+      "position": "Professor",
+      "email": "neenujohnson@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Reshmi R",
+      "position": "Professor",
+      "email": "reshmiajay@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Lt. Dr. Prasad J C",
+      "position": "Professor",
+      "email": "prasad@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Mahesh C",
+      "position": "Professor",
+      "email": "mahesh@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Pankaj Kumar G",
+      "position": "Professor",
+      "email": "pankaj@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Anitha T Nair",
+      "position": "Professor",
+      "email": "anitha.mrt@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Chethna Joy",
+      "position": "Professor",
+      "email": "chethnajoy@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Hansa J Thattil",
+      "position": "Professor",
+      "email": "hansa@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Jismy Mathew",
+      "position": "Professor",
+      "email": "jismymathew@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Meenu Mathew",
+      "position": "Professor",
+      "email": "meenumathew@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Neha Beegam P.E",
+      "position": "Professor",
+      "email": "nehabeegam@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Nithya Paul",
+      "position": "Professor",
+      "email": "nithyapaul@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Preethi N P",
+      "position": "Professor",
+      "email": "preethi.np@fisat.ac.in",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Roshna K I",
+      "position": "Professor",
+      "email": "kiroshna@fisat.ac.in",
+      "department": "Computer Science"
+    }
+  ],
+
+  "Electronics And Instrumentation":
+  [
+    {
+      "name": "Abi P Mathew",
+      "position": "Professor",
+      "email": "abimathew@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Anil Johny",
+      "position": "Professor",
+      "email": "aniljohny@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Anish Mathew K",
+      "position": "Professor",
+      "email": "anishmathewk@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "S Sundararajan",
+      "position": "Professor",
+       "email": "ssundar@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Sreevidya P",
+      "position": "Professor",
+      "email": "sreevidyap@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Anila Mathew",
+      "position": "Professor",
+      "email": "anilamathew@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Beenu Riju",
+      "position": "Professor",
+      "email": "beenuriju@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+     {
+      "name": "Honey Devassy",
+      "position": "Professor",
+      "email": "honeydevassy@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Raji P",
+      "position": "Professor",
+      "email": "rajiarun@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    },
+    {
+      "name": "Sheffy Thomas",
+      "position": "Professor",
+      "email": "sheffythomas@fisat.ac.in",
+      "department": "Electronics and Instrumentation"
+    }
+  ],
+
+  "Electronics And Communication":
+  [
+  
+  
+  {
+    "name": "Anil Kumar M N",
+    "position": "Professor",
+    "email": "mn_anilkumar@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Bejoy Varghese",
+    "position": "Professor",
+    "email": "bejoyvarghese@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Mini P R",
+    "position": "Professor",
+    "email": "mini@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "S Krishna Kumar",
+    "position": "Professor",
+    "email": "s_krishnakumar@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Anoop E G",
+    "position": "Professor",
+    "email": "anoop.eg@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Basil K Jeemon",
+    "position": "Professor",
+    "email": "basilkjeemon@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Benoy Abraham",
+    "position": "Professor",
+    "email": "benoyab@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Noble G",
+    "position": "Professor",
+    "email": "nobleg@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Aiswariya Raj",
+    "position": "Professor",
+    "email": "aiswarya@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Ambili A R",
+    "position": "Professor",
+    "email": "ambili_ar@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Bini V K",
+    "position": "Professor",
+    "email": "binivk@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Christy Jose",
+    "position": "Professor",
+    "email": "josechristy@gmail.com",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Deepa N R",
+    "position": "Professor",
+    "email": "deepanr@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Dhanya S",
+    "position": "Professor",
+    "email": "dhanyas@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Elza George",
+    "position": "Professor",
+    "email": "elzageorge@fisat.ac.in",
+    "department": "Electronics and Communication"
+  },
+  {
+    "name": "Jilu George",
+    "position": "Professor",
+    "email": "jilugeo@fisat.ac.in",
+    "department": "Electronics and Communication"
+  }
+
+
+ ],
+ "Electrical and Electronics Engineering": [
+  {
+    "name": "Archana R",
+    "position": "Professor",
+    "email": "archana@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Rabiya Rasheed",
+    "position": "Professor",
+    "email": "rabiyarasheed@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Surya Natarajan",
+    "position": "Professor",
+    "email": "suryanatarajan@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Parvathy R",
+    "position": "Professor",
+    "email": "parvathyrani@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Rinku Scaria",
+    "position": "Professor",
+    "email": "rinkuscaria@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Surya Susan Alex",
+    "position": "Professor",
+    "email": "suryasusanalex@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Stany E George",
+    "position": "Professor",
+    "email": "stanygeorge@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Deepa K",
+    "position": "Professor",
+    "email": "deepak@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Ms. Jyothi G K",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "jyothigk@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Ms. Rakhee R",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "rakheerajesh@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Ms. Sreeja E A",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "sreejaea@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  },
+  {
+    "name": "Ms. Veena Wilson",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "veenawilson@fisat.ac.in",
+    "department": "Electrical and Electronics Engineering"
+  }
+],
+
+"Civil Engineering": [
+  {
+    "name": "Dr. Asha Joseph",
+    "position": "Professor",
+    "email": "ashameledath@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Dr. Beena B R",
+    "position": "Associate Professor",
+    "email": "beenabr@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Dr. Jiji Antony",
+    "position": "Professor",
+    "email": "jijiantony@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Dr. Kavitha P.E",
+    "position": "Professor & HoD",
+    "email": "kavithape@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Dr. Sumayya Naznin P H",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "sumayyanaznin@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Dr. Unni Kartha G",
+    "position": "Dean (Academics)",
+    "email": "unnikartha@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Mr. Abin Thomas C A",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "abinabraham@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Mr. Sreerath S",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "sreeraths@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Abhiya Abbas Mundol",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "abhiyamundol@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Anna Rose Varghese",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "annarosev@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Keerthi Sabu",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "keerthisabu@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Lidiya P M",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "lidiyapm@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Neeraja Nair",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "neerajanair@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Panjami K",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "panjamik@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Preethi M",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "prepreethiml83@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Rajalakshmi T R",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "trrajalakshmi@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Reshma Prasad",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "reshmaprasad@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Rinu J Achison",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "rinuachison@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Sharon Jacob",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "sharonjacob@fisat.ac.in",
+    "department": "Civil Engineering"
+  },
+  {
+    "name": "Ms. Sowmya V Krishnankutty",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "sowmyav@fisat.ac.in",
+    "department": "Civil Engineering"
+  }
+],
+
+"Mechanical Engineering": [
+  {
+    "name": "Dr. Devi Parvathy S",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "d_parvathy@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Dr. Harish T M",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "harishtm@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Dr. Jose Cherian",
+    "position": "Professor",
+    "email": "josecherian@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Dr. Rejeesh C R",
+    "position": "Professor & HoD",
+    "email": "rejeeshcr@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Dr. Sumanlal M R",
+    "position": "Professor",
+    "email": "sumanlal@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Anoop Sankar",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "anoopsankar@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Arun J Kulangara",
+    "position": "Assistant Professor",
+    "email": "arunjkulangara@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Dileep G",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "dileepg@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Joseph Pappachan",
+    "position": "Assistant Professor",
+    "email": "Josephpappachan@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Priyadarshi Dutt",
+    "position": "Assistant Professor",
+    "email": "priyadarshi.mech@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Sreejesh K",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "sreejeshk@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Syam K",
+    "position": "Assistant Professor",
+    "email": "syamk@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Texo Jose",
+    "position": "Assistant Professor",
+    "email": "texojose@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Jiju PP",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "jijupp@fisat.c.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Prince Mattom",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "princemattams@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Rahul V",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "rahulvasu@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Raju M D",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "rajumd@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Sajan S",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "sajans@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Srijith Rajeev",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "srejithrajeev@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Tom Anto",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "tomanto@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Mr. Unnikrishnan S Nair",
+    "position": "Assistant Professor (Special Grade)",
+    "email": "unnikrishnansnair@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  },
+  {
+    "name": "Ms. Suni Mathai",
+    "position": "Assistant Professor (Senior Grade)",
+    "email": "sunimathai@fisat.ac.in",
+    "department": "Mechanical Engineering"
+  }
+]
+
+  
+
+}
